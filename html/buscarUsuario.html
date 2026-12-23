@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Buscar Usuário</h2>
+    <form action="buscaUser.php" method="post">
+        <label for="campoBusca">Buscar por:</label>
+        <div>
+            <input type="text" name="valorBusca" required>
+            <select name="campoBusca" id="campoBusca">
+                <option value="cpf">CPF</option>
+                <option value="nome">Nome</option>
+                <option value="email">Email</option>
+            </select>
+        </div>
+        <button type="submit">Buscar</button>
+    </form>
+</body>
+</html>
