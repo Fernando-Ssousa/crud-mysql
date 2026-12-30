@@ -2,11 +2,9 @@
 
 **Última atualização:** 04 de abril de 2025
 
-<!--
 <div style="display: flex; justify-content: center; align-items: center;">
-  <img src="./images/urna.gif" alt="Demonstração do projeto Urna Eletrônica" width="800" />
+  <img src="./css/crud-mysql-gif.gif" alt="Demonstração do projeto CRUD MySQL" width="800" />
 </div>
--->
 
 ## 📌 Sobre o projeto
 
